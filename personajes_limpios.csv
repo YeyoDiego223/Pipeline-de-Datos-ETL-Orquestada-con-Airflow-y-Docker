@@ -1,0 +1,11 @@
+nombre,altura_cm,peso_kg,color_pelo,planeta_natal
+Luke Skywalker,172,77,blond,https://swapi.dev/api/planets/1/
+C-3PO,167,75,n/a,https://swapi.dev/api/planets/1/
+R2-D2,96,32,n/a,https://swapi.dev/api/planets/8/
+Darth Vader,202,136,none,https://swapi.dev/api/planets/1/
+Leia Organa,150,49,brown,https://swapi.dev/api/planets/2/
+Owen Lars,178,120,"brown, grey",https://swapi.dev/api/planets/1/
+Beru Whitesun lars,165,75,brown,https://swapi.dev/api/planets/1/
+R5-D4,97,32,n/a,https://swapi.dev/api/planets/1/
+Biggs Darklighter,183,84,black,https://swapi.dev/api/planets/1/
+Obi-Wan Kenobi,182,77,"auburn, white",https://swapi.dev/api/planets/20/
